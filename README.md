@@ -56,6 +56,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [JSONLint](https://jsonlint.com) - Validate and format JSON with error reporting.
 - [JWT Decoder](https://dailytoolkit.app/tools/jwt-decoder) - Decode and inspect a JWT header, payload, and signature.
 - [JWT Generator](https://dailytoolkit.app/tools/jwt-generator) - Generate signed JWTs for testing and development.
+- [JWT Secret Key Generator](https://jwtsecretkeygenerator.org/) - Generate HS256, HS384 and HS512 signing secrets in the browser with correct byte lengths and Hex, Base64 or Base64URL output.
 - [jwt.io](https://jwt.io) - Decode, verify, and generate JSON Web Tokens.
 - [Markdown to HTML](https://dailytoolkit.app/tools/markdown-to-html) - Convert Markdown to clean HTML.
 - [Meta Tag Generator](https://dailytoolkit.app/tools/meta-tag-generator) - Generate SEO and Open Graph meta tags.

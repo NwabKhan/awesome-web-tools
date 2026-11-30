@@ -140,6 +140,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [JPG to PNG Converter](https://dailytoolkit.app/tools/jpg-to-png-converter) - Convert JPG images to PNG.
 - [MarketPack](https://softpeanut.github.io/marketpack/) - Resize product photos for marketplaces and download them as a ZIP.
 - [Metadata Remover](https://metadataremover.ai/) - Inspect and remove file metadata locally in the browser.
+- [Offline GIF Editor](https://offlinegifeditor.com/) - Edit, crop, resize, compress, and convert GIF, APNG, and WebP animations locally in the browser with zero uploads.
 - [Photopea](https://www.photopea.com) - Edit images with a full browser-based photo editor.
 - [PNG to JPG Converter](https://dailytoolkit.app/tools/png-to-jpg-converter) - Convert PNG images to JPG.
 - [Quick Image Kit](https://quickimagekit.com/compress-image) - Compress and resize images without signup.

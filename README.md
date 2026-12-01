@@ -92,6 +92,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Invoice Generator](https://invoice-generator.appsnap.co.uk) - Create invoices with line items and download them as PDF.
 - [Loan EMI Calculator](https://dailytoolkit.app/tools/loan-emi-calculator) - Calculate loan EMI, total interest, and payment schedule.
 - [Loan / Mortgage Calculator](https://dailytoolkit.app/tools/loan-mortgage-calculator) - Estimate mortgage payments, interest, and amortization.
+- [Marquorum Affiliate Commission Calculator](https://marquorum.com/commissions-and-payouts#commission-calculator-title) - Estimate affiliate commission from one subscription using its price, rate, and successful monthly payments.
 - [Personal Loan EMI Calculator](https://dailytoolkit.app/tools/personal-loan-emi-calculator) - Calculate EMI and interest for a personal loan.
 - [Shift Roster & Pay Platform](https://shiftrosterpay.com/) - Plan shifts and estimate monthly earnings in the browser.
 - [SmartBizCalc](https://smartbizcalc.com) - Use business calculators for payroll, tax, break-even, startup costs, and pricing.

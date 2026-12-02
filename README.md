@@ -132,6 +132,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 ## Image Tools
 
 - [Blur Background](https://blurbackground.vip) - Automatically blur image backgrounds.
+- [BriefPic Image Splitter](https://briefpic.app/en/use-cases/image-splitter) - Slice images into grid tiles (ZIP) or 2x2 and 3x3 printable Letter/A4 poster PDFs locally in the browser.
 - [Compress Image to 50KB](https://intabtools.com/image/compress-image-to-50kb) - Compress an image toward a 50 KB target size in the browser.
 - [HEIC to JPG Converter](https://heictojpg.thinkforu.org/) - Convert HEIC images to JPG without signup.
 - [Image Compressor](https://dailytoolkit.app/tools/image-compressor) - Compress JPG, PNG, and WebP images in the browser.

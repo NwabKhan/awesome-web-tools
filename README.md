@@ -103,6 +103,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Body Mass Index Calculator](https://dailytoolkit.app/tools/bmi-calculator) - Calculate body mass index from height and weight.
 - [Calorie Calculator](https://dailytoolkit.app/tools/calorie-calculator) - Estimate daily calorie needs from personal stats and activity.
 - [Omni Calculator — Health](https://www.omnicalculator.com/health) - Use health and fitness calculators across common topics.
+- [Supplement Cost Per Serving Calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/) - Compare supplements by cost per serving instead of bottle price.
 
 ## Education
 

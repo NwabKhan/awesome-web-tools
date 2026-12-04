@@ -85,6 +85,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 ## Finance
 
 - [Bill Sahulat](https://billsahulat.com/) - Check and view utility bills online.
+- [Billsmith](https://billsmith.app/) - Create invoices, estimates and receipts with UK VAT, CIS or US sales tax, and download them as PDF or Word.
 - [Compound Interest Calculator](https://superhubutils.netlify.app/finance/compound-interest) - Project compound growth with regular contributions.
 - [Currency Converter](https://superhubutils.netlify.app/finance/currency-converter) - Convert between currencies using live exchange rates.
 - [Future Value Calculator](https://future-value-calculator.com/) - Project investment growth with deposits, withdrawals, inflation, and rate scenarios.

@@ -154,6 +154,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 ## Video Tools
 
 - [Video Size Reducer](https://videosizereducer.org) - Compress MP4 videos by target size or quality preset in the browser.
+- [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) - Check a webcam preview, resolution, and estimated frame rate before recording.
 
 ## Generators
 

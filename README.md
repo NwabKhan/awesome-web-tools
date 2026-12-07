@@ -39,6 +39,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Textbench](https://textbench.app) - Use text cleanup, conversion, encoding, hashing, and generator tools in one page.
 - [Webdings Translator](https://typegleam.com/webdings-translator/) - Convert text to and from Webdings-style Unicode symbols.
 - [Word Counter](https://dailytoolkit.app/tools/word-counter) - Analyze word, character, sentence, paragraph, and reading-time counts.
+- [Words to Pages](https://texttoolshed.com/words-to-pages/) - Estimate page count from a word count, type size, font and line spacing.
 
 ## Developer Tools
 

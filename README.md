@@ -119,6 +119,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 
 ## Design
 
+- [Tatany](https://tatany.app/tattoo-to-stencil) - Web-based AI tattoo design studio and photo-to-stencil converter.
 - [Color Converter](https://dailytoolkit.app/tools/color-converter) - Convert colors between HEX, RGB, HSL, and other formats.
 - [Color Hunt](https://colorhunt.co) - Browse curated color palette inspiration.
 - [Color Palette Generator](https://dailytoolkit.app/tools/color-palette-generator) - Generate and export color palettes.

@@ -67,6 +67,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [URL Encoder / Decoder](https://dailytoolkit.app/tools/url-encoder) - Encode and decode URL components and query strings.
 - [User Agent Parser](https://superhubutils.netlify.app/dev/user-agent-parser) - Parse a user agent string into browser, OS, and device details.
 - [UUID Generator](https://dailytoolkit.app/tools/uuid-generator) - Generate UUID v4 values individually or in bulk.
+- [OmniMice](https://omnimice.com/) - 30 free browser-based utilities including local EXIF/PDF metadata stripping, CSV import fixing, Parquet DuckDB SQL, audio waveform trimming, laser kerf box SVG, and SVG-to-STL 3D extrusion.
 
 ## Math & Numbers
 

@@ -158,6 +158,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 ## Generators
 
 - [Bitwarden Password Generator](https://bitwarden.com/password-generator) - Generate strong passwords and passphrases.
+- [Breaking Bad Logo Creator](https://breakingbadlogocreator.com/) - Turn two words into a periodic-table-style title card and share a link or download a video.
 - [Coded Message Generator](https://www.appergo.com/en/online-tools/codes/coded-message-generator/index.html) - Create an encoded message together with its explained solution.
 - [Favicon.io](https://favicon.io) - Generate favicons from text, images, or emoji.
 - [Hashtag Generator](https://dailytoolkit.app/tools/hashtag-generator) - Generate hashtags for social posts.

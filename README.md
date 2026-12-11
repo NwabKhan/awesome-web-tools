@@ -153,6 +153,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 
 ## Video Tools
 
+- [MediaTranscode2](https://mediatranscode.vercel.app/) - Convert MOV, MKV, and MP4 clips to MP4 at 480p, 720p, or 1080p and preview the output.
 - [Video Size Reducer](https://videosizereducer.org) - Compress MP4 videos by target size or quality preset in the browser.
 
 ## Generators

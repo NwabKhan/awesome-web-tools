@@ -81,6 +81,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Percentage Increase Calculator](https://dailytoolkit.app/tools/percentage-increase-calculator) - Calculate the percentage increase between two values.
 - [Scientific Calculator](https://dailytoolkit.app/tools/scientific-calculator) - Use trigonometric, logarithmic, and other scientific functions.
 - [Time Calculator](https://dailytoolkit.app/tools/time-calculator) - Add, subtract, and convert time durations.
+- [Topsoil Calculator](https://topsoilcalculatoronline.com/) - Estimate topsoil volume, weight, and cost.
 
 ## Finance
 

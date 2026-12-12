@@ -95,6 +95,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Personal Loan EMI Calculator](https://dailytoolkit.app/tools/personal-loan-emi-calculator) - Calculate EMI and interest for a personal loan.
 - [Shift Roster & Pay Platform](https://shiftrosterpay.com/) - Plan shifts and estimate monthly earnings in the browser.
 - [SmartBizCalc](https://smartbizcalc.com) - Use business calculators for payroll, tax, break-even, startup costs, and pricing.
+- [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) - Estimate eBay selling fees, net profit, and break-even price for the US, UK, and Germany.
 - [Stock Average Calculator](https://stockavg.com/) - Calculate cost basis and average share price.
 
 ## Health

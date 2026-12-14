@@ -67,6 +67,8 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [URL Encoder / Decoder](https://dailytoolkit.app/tools/url-encoder) - Encode and decode URL components and query strings.
 - [User Agent Parser](https://superhubutils.netlify.app/dev/user-agent-parser) - Parse a user agent string into browser, OS, and device details.
 - [UUID Generator](https://dailytoolkit.app/tools/uuid-generator) - Generate UUID v4 values individually or in bulk.
+- [ZebraKit](https://zebra-kit.com/) - Privacy-first client-side developer toolkit: regex tester, base64, JSON, HTML entities, timestamp and more. All calculations run locally in your browser, no data upload.
+
 
 ## Math & Numbers
 

@@ -42,6 +42,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 
 ## Developer Tools
 
+- [2FA QR Code Reader](https://pvadepot.com/tools/2fa-qr-code-reader/) - Decode 2FA and Google Authenticator export QR codes into TOTP secrets in the browser.
 - [API Status Badges](https://apistatuscheck.com/badges) - Create live SVG status badges for supported APIs.
 - [Base64 Encoder / Decoder](https://dailytoolkit.app/tools/base64-encoder) - Encode and decode text or files to and from Base64.
 - [crontab.guru](https://crontab.guru) - Build and understand cron schedule expressions.

@@ -149,6 +149,8 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [TinyPNG](https://tinypng.com) - Compress PNG and JPEG images.
 - [ToolSuite Image Compressor](https://toolsuite.fit/tools/image-compressor) - Compress and convert JPEG, PNG, and WebP images in the browser.
 - [UnHEIC](https://unheic.io/) - Convert HEIC and HEIF files to JPG, PNG, PDF, or WebP.
+- [V U This](https://vuthis.com/show-photos-on-tv) - Show a photo slideshow on a TV from your phone without casting.
+
 - [WebP Converter](https://dailytoolkit.app/tools/webp-converter) - Convert images to and from WebP.
 
 ## Video Tools

@@ -21,6 +21,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 
 ## Text Tools
 
+- [AI to Human Text Converter](https://aitohumantext.cc) - Clean AI clichés and rewrite English text for natural rhythm in the browser.
 - [Ambigram Generator](https://intabtools.com/text/ambigram-generator) - Convert text into Unicode characters that read the same when rotated 180 degrees.
 - [Character Counter](https://dailytoolkit.app/tools/character-counter) - Count characters with and without spaces in real time.
 - [Convert Case](https://convertcase.net) - Convert text between upper, lower, title, sentence, and other cases.

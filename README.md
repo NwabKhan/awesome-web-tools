@@ -109,6 +109,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Age Calculator](https://dailytoolkit.app/tools/age-calculator) - Calculate exact age in years, months, and days.
 - [CGPA Calculator](https://dailytoolkit.app/tools/cgpa-calculator) - Calculate cumulative GPA across multiple semesters.
 - [Final Grade Calculator](https://dailytoolkit.app/tools/final-grade-calculator) - Calculate the final-exam score needed to reach a target course grade.
+-  [Fully Funded Checker](https://insurab.com/fully-funded-checker/) - Free checker that scores what a scholarship really covers and estimates your monthly money gap.
 - [GPA Calculator](https://dailytoolkit.app/tools/gpa-calculator) - Calculate semester GPA using grades and credit hours.
 - [Grade Calculator](https://dailytoolkit.app/tools/grade-calculator) - Calculate overall course scores from assignments, tests, and other grades.
 - [High School GPA Calculator](https://dailytoolkit.app/tools/high-school-gpa-calculator) - Calculate high-school GPA from course grades and credits.

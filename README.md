@@ -102,6 +102,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [BMR Calculator](https://dailytoolkit.app/tools/bmr-calculator) - Calculate basal metabolic rate for estimated daily energy use.
 - [Body Mass Index Calculator](https://dailytoolkit.app/tools/bmi-calculator) - Calculate body mass index from height and weight.
 - [Calorie Calculator](https://dailytoolkit.app/tools/calorie-calculator) - Estimate daily calorie needs from personal stats and activity.
+- [Health Vietnam](https://healthvietnam.com/en/tools) - Run 41 free browser-based clinical and nutrition calculators including BMI, BMR, eGFR, and blood pressure.
 - [Omni Calculator — Health](https://www.omnicalculator.com/health) - Use health and fitness calculators across common topics.
 
 ## Education

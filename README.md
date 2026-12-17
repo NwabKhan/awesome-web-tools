@@ -95,6 +95,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Personal Loan EMI Calculator](https://dailytoolkit.app/tools/personal-loan-emi-calculator) - Calculate EMI and interest for a personal loan.
 - [Shift Roster & Pay Platform](https://shiftrosterpay.com/) - Plan shifts and estimate monthly earnings in the browser.
 - [SmartBizCalc](https://smartbizcalc.com) - Use business calculators for payroll, tax, break-even, startup costs, and pricing.
+- [Solo Studio Rate Check](https://jisungstudio.github.io/rate-check/) - Work out the minimum hourly rate needed to hit a monthly take-home target after fees, tax and unbilled admin time.
 - [Stock Average Calculator](https://stockavg.com/) - Calculate cost basis and average share price.
 
 ## Health

@@ -153,6 +153,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 
 ## Video Tools
 
+- [SpokesX Caption & SRT/VTT Pacing Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Audit HTML5 WebVTT and SRT subtitle line length, reading speed, and 9:16 safe zones locally in the browser.
 - [Video Size Reducer](https://videosizereducer.org) - Compress MP4 videos by target size or quality preset in the browser.
 
 ## Generators

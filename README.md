@@ -90,6 +90,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Future Value Calculator](https://future-value-calculator.com/) - Project investment growth with deposits, withdrawals, inflation, and rate scenarios.
 - [Home Loan EMI Calculator](https://dailytoolkit.app/tools/home-loan-emi-calculator) - Calculate EMI and interest for a home loan.
 - [Invoice Generator](https://invoice-generator.appsnap.co.uk) - Create invoices with line items and download them as PDF.
+- [Late Payment Calculator](https://bizgoat.io/tools/late-payment-calculator) - Calculate interest and a late fee on an overdue invoice from the amount, rate and days late.
 - [Loan EMI Calculator](https://dailytoolkit.app/tools/loan-emi-calculator) - Calculate loan EMI, total interest, and payment schedule.
 - [Loan / Mortgage Calculator](https://dailytoolkit.app/tools/loan-mortgage-calculator) - Estimate mortgage payments, interest, and amortization.
 - [Personal Loan EMI Calculator](https://dailytoolkit.app/tools/personal-loan-emi-calculator) - Calculate EMI and interest for a personal loan.

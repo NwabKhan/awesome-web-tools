@@ -145,6 +145,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Quick Image Kit](https://quickimagekit.com/compress-image) - Compress and resize images without signup.
 - [remove.bg](https://www.remove.bg) - Remove image backgrounds automatically.
 - [SnapOG](https://sittichai9680.github.io/snapog/) - Generate and download 1200×630 Open Graph images.
+- [SnapShrink](https://snapshrink-tools.pages.dev) - Compress to a target KB, convert, resize, crop and strip EXIF, up to 60 images per batch, in the browser.
 - [Squoosh](https://squoosh.app) - Compress and compare images in the browser.
 - [TinyPNG](https://tinypng.com) - Compress PNG and JPEG images.
 - [ToolSuite Image Compressor](https://toolsuite.fit/tools/image-compressor) - Compress and convert JPEG, PNG, and WebP images in the browser.

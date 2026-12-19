@@ -10,6 +10,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Developer Tools](#developer-tools)
 - [Math & Numbers](#math--numbers)
 - [Finance](#finance)
+- - [IsDownNow](https://isdownnow.com/) - Check real-time outage status and live incident reports for 3,226+ websites and services without sign-up.
 - [Health](#health)
 - [Education](#education)
 - [Design](#design)

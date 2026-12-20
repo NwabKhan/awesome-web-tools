@@ -185,5 +185,3 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request.
 This list is released under [CC0 1.0 Universal](LICENSE) (Public Domain).
 
 To the extent possible under law, all copyright and related rights have been waived. You may copy, modify, distribute, or use this list — even commercially — without asking permission.
-
-- 

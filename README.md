@@ -151,6 +151,8 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [UnHEIC](https://unheic.io/) - Convert HEIC and HEIF files to JPG, PNG, PDF, or WebP.
 - [WebP Converter](https://dailytoolkit.app/tools/webp-converter) - Convert images to and from WebP.
 
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale sprites in the browser.
+
 ## Video Tools
 
 - [Video Size Reducer](https://videosizereducer.org) - Compress MP4 videos by target size or quality preset in the browser.

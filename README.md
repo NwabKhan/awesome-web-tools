@@ -67,6 +67,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [URL Encoder / Decoder](https://dailytoolkit.app/tools/url-encoder) - Encode and decode URL components and query strings.
 - [User Agent Parser](https://superhubutils.netlify.app/dev/user-agent-parser) - Parse a user agent string into browser, OS, and device details.
 - [UUID Generator](https://dailytoolkit.app/tools/uuid-generator) - Generate UUID v4 values individually or in bulk.
+- [DevToolsKit Hub](https://www.devtoolskit.tech/tools/dev) - Use browser-based JSON, regex, Base64, JWT, UUID, hash and timestamp utilities; no sign-up and nothing uploaded.
 
 ## Math & Numbers
 

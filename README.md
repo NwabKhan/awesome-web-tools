@@ -70,6 +70,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 
 ## Math & Numbers
 
+- [Battery Runtime Calculator](https://battery.yiwen.loc.cc/) - Calculate real battery runtime for fridges, CPAP, Starlink and RV loads.
 - [Calculator.net](https://www.calculator.net) - Use a large collection of calculators across many topics.
 - [Concrete Estimator Hub](https://concreteestimatorhub.com/) - Estimate slab volume, bag counts, post holes, ready-mix, and material costs.
 - [Date Calculator](https://dailytoolkit.app/tools/date-calculator) - Calculate the difference between two dates.

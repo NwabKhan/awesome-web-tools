@@ -67,7 +67,8 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [URL Encoder / Decoder](https://dailytoolkit.app/tools/url-encoder) - Encode and decode URL components and query strings.
 - [User Agent Parser](https://superhubutils.netlify.app/dev/user-agent-parser) - Parse a user agent string into browser, OS, and device details.
 - [UUID Generator](https://dailytoolkit.app/tools/uuid-generator) - Generate UUID v4 values individually or in bulk.
-
+- [ShiftTools](https://shifttools.in/) - 114 free, privacy-first browser utilities for developers, PDF/media workflows, RF & electronics calculators, and Indian finance calculators (most tools run locally with no sign-up).
+- 
 ## Math & Numbers
 
 - [Calculator.net](https://www.calculator.net) - Use a large collection of calculators across many topics.

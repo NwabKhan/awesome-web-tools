@@ -112,6 +112,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [GPA Calculator](https://dailytoolkit.app/tools/gpa-calculator) - Calculate semester GPA using grades and credit hours.
 - [Grade Calculator](https://dailytoolkit.app/tools/grade-calculator) - Calculate overall course scores from assignments, tests, and other grades.
 - [High School GPA Calculator](https://dailytoolkit.app/tools/high-school-gpa-calculator) - Calculate high-school GPA from course grades and credits.
+- [Moment Timer](https://xort486-max.github.io/moment-timer/) - Free, open-source study timer with Pomodoro, ambient sounds, and a shareable study-session card.
 - [RapidTables](https://www.rapidtables.com) - Use reference tables, converters, calculators, and educational utilities.
 - [Test Grade Calculator](https://dailytoolkit.app/tools/test-grade-calculator) - Calculate a test percentage and letter grade from correct answers.
 - [Weighted GPA Calculator](https://dailytoolkit.app/tools/weighted-gpa-calculator) - Calculate weighted GPA using course grades, credits, and course levels.

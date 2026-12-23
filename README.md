@@ -68,6 +68,8 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [User Agent Parser](https://superhubutils.netlify.app/dev/user-agent-parser) - Parse a user agent string into browser, OS, and device details.
 - [UUID Generator](https://dailytoolkit.app/tools/uuid-generator) - Generate UUID v4 values individually or in bulk.
 
+- [SealedInbox](https://sealedinbox.eu/en/) - Temporary EU-hosted disposable email inbox with automatic OTP verification code extraction and no registration.
+
 ## Math & Numbers
 
 - [Calculator.net](https://www.calculator.net) - Use a large collection of calculators across many topics.
@@ -97,6 +99,8 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [SmartBizCalc](https://smartbizcalc.com) - Use business calculators for payroll, tax, break-even, startup costs, and pricing.
 - [Stock Average Calculator](https://stockavg.com/) - Calculate cost basis and average share price.
 
+- [MoersbergerIT GiroCode Generator](https://www.moersbergerit.de/girocode-generator/) - Free browser-based EPC QR (GiroCode) generator for SEPA transfers with IBAN validation and PNG/SVG export.
+
 ## Health
 
 - [BMR Calculator](https://dailytoolkit.app/tools/bmr-calculator) - Calculate basal metabolic rate for estimated daily energy use.
@@ -116,6 +120,8 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Test Grade Calculator](https://dailytoolkit.app/tools/test-grade-calculator) - Calculate a test percentage and letter grade from correct answers.
 - [Weighted GPA Calculator](https://dailytoolkit.app/tools/weighted-gpa-calculator) - Calculate weighted GPA using course grades, credits, and course levels.
 - [Wolfram Alpha](https://www.wolframalpha.com) - Query a computational knowledge engine for math and science.
+
+- [Moersberger Tools](https://www.moersbergertools.de/) - 94 free German browser-based calculators, PDF tools, Swiss QR-bill generator and school templates running locally without sign-up.
 
 ## Design
 

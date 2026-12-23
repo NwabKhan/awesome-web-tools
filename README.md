@@ -111,6 +111,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Final Grade Calculator](https://dailytoolkit.app/tools/final-grade-calculator) - Calculate the final-exam score needed to reach a target course grade.
 - [GPA Calculator](https://dailytoolkit.app/tools/gpa-calculator) - Calculate semester GPA using grades and credit hours.
 - [Grade Calculator](https://dailytoolkit.app/tools/grade-calculator) - Calculate overall course scores from assignments, tests, and other grades.
+- [Grade Calculator](https://grade.yiwen.loc.cc/) - Calculate final grades, weighted grades and GPA in the browser.
 - [High School GPA Calculator](https://dailytoolkit.app/tools/high-school-gpa-calculator) - Calculate high-school GPA from course grades and credits.
 - [RapidTables](https://www.rapidtables.com) - Use reference tables, converters, calculators, and educational utilities.
 - [Test Grade Calculator](https://dailytoolkit.app/tools/test-grade-calculator) - Calculate a test percentage and letter grade from correct answers.

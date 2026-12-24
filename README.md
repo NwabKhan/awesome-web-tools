@@ -26,6 +26,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Convert Case](https://convertcase.net) - Convert text between upper, lower, title, sentence, and other cases.
 - [Diffchecker](https://www.diffchecker.com) - Compare two texts and highlight their differences.
 - [Diffhero](https://diffhero.app) - Compare text and code with syntax highlighting and word-level differences.
+- [DiffRail LaTeX Revision Check](https://mannalex2001.github.io/diffrail-checks/latex-revision-check/) - Compare citation keys in two LaTeX excerpts and list added and removed keys.
 - [FontifyHub](https://fontifyhub.com) - Generate stylized Unicode text for usernames, profiles, messages, and social media.
 - [Gothic Font Generator](https://intabtools.com/text/gothic-font-generator) - Convert text into Fraktur-style Unicode characters.
 - [Invisible Character](https://intabtools.com/text/invisible-character) - Copy invisible and zero-width Unicode characters.

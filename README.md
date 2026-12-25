@@ -29,6 +29,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [FontifyHub](https://fontifyhub.com) - Generate stylized Unicode text for usernames, profiles, messages, and social media.
 - [Gothic Font Generator](https://intabtools.com/text/gothic-font-generator) - Convert text into Fraktur-style Unicode characters.
 - [Invisible Character](https://intabtools.com/text/invisible-character) - Copy invisible and zero-width Unicode characters.
+- [KaomojiCopy](https://kaomojicopy.org) - Copy 1,054 Japanese kaomoji, 703 Unicode symbols, 90 text dividers, and 12 invisible characters with a 7-slot Kaomoji Maker and code-point metadata.
 - [Landing Page Clarity Checker](https://yunczo.github.io/landing-page-clarity-audit/clarity-checker.html) - Check headline and CTA copy against seven editorial signals.
 - [Letter Counter](https://dailytoolkit.app/tools/letter-counter) - Count letters and letter frequency in text.
 - [Remove Duplicate Lines](https://dailytoolkit.app/tools/remove-duplicate-lines) - Remove duplicate or blank lines from text.

@@ -50,6 +50,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [DevScratchpad](https://devscratchpad.tech) - Use a client-side developer utility suite with no data collection.
 - [Epoch Converter](https://www.epochconverter.com) - Convert Unix timestamps to readable dates.
 - [Hardware Test Tools](https://hardware-test.uwarp.design/) - Test webcam, microphone, keyboard, mouse, and display hardware.
+- [Hex Editor](https://tools.buildverse.dev/tools/hex-editor-online) - View and edit the bytes of a file, with find and replace.
 - [HTML to Markdown](https://dailytoolkit.app/tools/html-to-markdown) - Convert HTML to clean Markdown.
 - [JieBang Tools](https://jiebang.site) - Use browser-based developer utilities for formatting, encoding, hashing, JWTs, cron, and more.
 - [JSON Formatter](https://dailytoolkit.app/tools/json-formatter) - Format, validate, and minify JSON with syntax highlighting.

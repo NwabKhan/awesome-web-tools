@@ -94,6 +94,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Loan / Mortgage Calculator](https://dailytoolkit.app/tools/loan-mortgage-calculator) - Estimate mortgage payments, interest, and amortization.
 - [Personal Loan EMI Calculator](https://dailytoolkit.app/tools/personal-loan-emi-calculator) - Calculate EMI and interest for a personal loan.
 - [Shift Roster & Pay Platform](https://shiftrosterpay.com/) - Plan shifts and estimate monthly earnings in the browser.
+- [Shopify Transaction Fee Calculator](https://ecomstorelaunch.com/tools/shopify-fee-calculator/) - Estimate monthly card fees and compare payment providers using order value and revenue.
 - [SmartBizCalc](https://smartbizcalc.com) - Use business calculators for payroll, tax, break-even, startup costs, and pricing.
 - [Stock Average Calculator](https://stockavg.com/) - Calculate cost basis and average share price.
 

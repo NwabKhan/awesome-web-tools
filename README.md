@@ -153,6 +153,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 
 ## Video Tools
 
+- [Superstorm Subtitle](https://huanghe0932-rgb.github.io/superstorm-subtitle/transcript.html?lang=en) - Extract plain text from SRT or LRC files and select one line of bilingual subtitles.
 - [Video Size Reducer](https://videosizereducer.org) - Compress MP4 videos by target size or quality preset in the browser.
 
 ## Generators

@@ -132,6 +132,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 ## Image Tools
 
 - [Blur Background](https://blurbackground.vip) - Automatically blur image backgrounds.
+- [Blur Part of a Photo](https://skin.brainy.ae/blur-photo) - Cover, pixelate or blur areas of a photo in the browser, without uploading it.
 - [Compress Image to 50KB](https://intabtools.com/image/compress-image-to-50kb) - Compress an image toward a 50 KB target size in the browser.
 - [HEIC to JPG Converter](https://heictojpg.thinkforu.org/) - Convert HEIC images to JPG without signup.
 - [Image Compressor](https://dailytoolkit.app/tools/image-compressor) - Compress JPG, PNG, and WebP images in the browser.

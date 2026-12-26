@@ -162,6 +162,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Favicon.io](https://favicon.io) - Generate favicons from text, images, or emoji.
 - [Hashtag Generator](https://dailytoolkit.app/tools/hashtag-generator) - Generate hashtags for social posts.
 - [Lorem Ipsum Generator](https://dailytoolkit.app/tools/lorem-ipsum-generator) - Generate placeholder lorem ipsum text.
+- [MyWiFiQR Print Studio](https://mywifiqr.com/print-studio/) - Create printable guest Wi-Fi QR signs as folding tents or cut cards on A4 or US Letter paper.
 - [Naratake WiFi QR Code Generator](https://naratake.com/en/tools/wifi-qr-code-generator) - Generate a scannable Wi-Fi QR code locally in the browser.
 - [Password Generator](https://dailytoolkit.app/tools/password-generator) - Generate customizable random passwords.
 - [Pet Names](https://petnames.dog/) - Generate and explore pet and animal name ideas.

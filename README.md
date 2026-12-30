@@ -37,6 +37,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Text Case Converter](https://dailytoolkit.app/tools/text-case-converter) - Switch text between upper, lower, title, sentence, and toggle case.
 - [Text Repeater](https://dailytoolkit.app/tools/text-repeater) - Repeat any text or phrase a specified number of times.
 - [Textbench](https://textbench.app) - Use text cleanup, conversion, encoding, hashing, and generator tools in one page.
+- [Vault Rewind](https://vault-rewind.comet-mink-8698.chatgpt.site/syncthing-conflict-files) - Find matching, changed and missing originals for sync conflict copies in local Obsidian folders.
 - [Webdings Translator](https://typegleam.com/webdings-translator/) - Convert text to and from Webdings-style Unicode symbols.
 - [Word Counter](https://dailytoolkit.app/tools/word-counter) - Analyze word, character, sentence, paragraph, and reading-time counts.
 

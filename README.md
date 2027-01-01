@@ -77,6 +77,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 - [Discount Calculator](https://dailytoolkit.app/tools/discount-calculator) - Calculate discounts, sale prices, and savings.
 - [Historical Length Converter](https://www.appergo.com/en/online-tools/conversion/historical-length-converter/index.html) - Convert historical units such as pieds, perches, and cubits.
 - [Omni Calculator](https://www.omnicalculator.com) - Use calculators covering math, science, finance, health, and more.
+- [BloxPayout 3-in-1 Robux Calculator](https://bloxpayout.com/tools/robux-calculator) - Calculate Roblox 30% Marketplace tax, reverse Gamepass pricing, +25% web Gift Card bonus, and 2027 DevEx payouts with exact integer math.
 - [Percentage Decrease Calculator](https://dailytoolkit.app/tools/percentage-decrease-calculator) - Calculate the percentage decrease between two values.
 - [Percentage Increase Calculator](https://dailytoolkit.app/tools/percentage-increase-calculator) - Calculate the percentage increase between two values.
 - [Scientific Calculator](https://dailytoolkit.app/tools/scientific-calculator) - Use trigonometric, logarithmic, and other scientific functions.
